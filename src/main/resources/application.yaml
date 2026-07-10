@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: spring_task5_app
+
+server:
+  port: 8085
+
+springdoc:
+  api-docs:
+    enabled: true
+
+jwt:
+  secret: 3qJ9xM0pZ7sB8fT1mV4eQ2uW9rA6yH5kP3dN0sL8cR1tG7zW
